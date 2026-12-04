@@ -45,3 +45,9 @@ Add `-DMINT_ONLY=<slug>` to configure one plugin, then build its `mint_<slug>_VS
 ## License
 
 [GNU AGPL-3.0-only](LICENSE) with the additional terms in [NOTICE](NOTICE). Modified versions must publish their source under the same license and use a different product name. Third-party components are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/mintaria-pantheon/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/mintaria-pantheon/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
